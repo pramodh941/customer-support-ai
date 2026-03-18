@@ -1,0 +1,2 @@
+If a user cannot login, they should try resetting their password.
+If the issue persists, contact support.

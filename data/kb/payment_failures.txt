@@ -1,0 +1,2 @@
+If a payment fails but amount is deducted, it will be refunded within 5-7 business days.
+Users should check their bank statement before raising a dispute.

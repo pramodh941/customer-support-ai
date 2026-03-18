@@ -1,0 +1,15 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Chroma DB (optional: you can exclude or include depending on submission)
+data/chroma_db/
+
+# VS Code settings (optional)
+.vscode/

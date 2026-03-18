@@ -1,0 +1,9 @@
+Some transactions may experience delays due to network issues, bank processing times, or high system load.
+
+In such cases:
+- Users are advised to wait for a few minutes and check transaction status again
+- If the amount is deducted but not reflected, it is usually updated within a few hours
+
+If the issue persists beyond 24 hours, users should contact customer support with transaction details.
+
+Delays are more common during peak hours or maintenance windows.

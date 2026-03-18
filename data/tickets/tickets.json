@@ -1,0 +1,52 @@
+[
+  {
+    "ticket_id": "TCKT-123",
+    "issue": "Payment failed but amount deducted",
+    "status": "Open",
+    "customer_name": "John Doe",
+    "priority": "High",
+    "created_at": "2026-03-15",
+    "channel": "Email",
+    "resolution_notes": ""
+  },
+  {
+    "ticket_id": "TCKT-124",
+    "issue": "Unable to login",
+    "status": "Resolved",
+    "customer_name": "Alice",
+    "priority": "Medium",
+    "created_at": "2026-03-14",
+    "channel": "Web",
+    "resolution_notes": "Password reset resolved the issue"
+  },
+  {
+  "ticket_id": "TCKT-125",
+  "issue": "Transaction delayed but amount deducted",
+  "status": "Open",
+  "customer_name": "Rahul Sharma",
+  "priority": "High",
+  "created_at": "2026-03-16",
+  "channel": "Mobile App",
+  "resolution_notes": ""
+  },
+  {
+    "ticket_id": "TCKT-126",
+    "issue": "Account locked after multiple failed login attempts",
+    "status": "Resolved",
+    "customer_name": "Priya Verma",
+    "priority": "Medium",
+    "created_at": "2026-03-13",
+    "channel": "Web",
+    "resolution_notes": "Account unlocked after identity verification and password reset"
+  },
+  {
+    "ticket_id": "TCKT-127",
+    "issue": "Refund not received after 7 business days",
+    "status": "Disputed",
+    "customer_name": "Amit Patel",
+    "priority": "High",
+    "created_at": "2026-03-12",
+    "channel": "Email",
+    "resolution_notes": "Customer raised dispute with bank; awaiting confirmation"
+  }
+]

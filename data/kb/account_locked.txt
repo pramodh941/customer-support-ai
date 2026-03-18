@@ -1,0 +1,9 @@
+If a user account is locked due to multiple failed login attempts, the account will be temporarily disabled for security reasons.
+
+Users can unlock their account by:
+- Waiting for 15-30 minutes and trying again
+- Using the "Forgot Password" option to reset credentials
+
+If the account remains locked, users should contact customer support for manual verification and unlocking.
+
+For security purposes, repeated failed attempts may trigger additional verification steps.
